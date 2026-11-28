@@ -5,9 +5,7 @@
 |---|---|
 | `iis_parse.py` | **IIS 日志**一键分析：UA 分人机、热点 URI、流量统计、慢请求、异常体检 |
 | `mft_timeline.py` | **文件落地日志（$MFT）**分析：时间线、三时间异常标注、目录/扩展名聚合 |
-| `decrypt_mkpasswd.py` | 星科中醫雲（MKWAS）`mk_login.Passwd/Passwd2` 离线解密（**仅用于本次事件取证**） |
 
-> 三个脚本都只读输入、不改原文件；除 `decrypt_mkpasswd.py` 外均无业务耦合，可直接复用。
 
 ---
 
